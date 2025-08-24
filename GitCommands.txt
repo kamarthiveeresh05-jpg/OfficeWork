@@ -1,0 +1,18 @@
+Local Laptop
+-------------
+* Download git software in the laptop 
+* Create empty folder
+* Go to empty folder 
+	cd 'folder/path'
+	cd 'veeresh'
+  Id CommandLine
+  -- -----------
+   1 cd .\Veerushss\
+   3 git init
+   4 git add .
+   9 git commit -m 'Data added'
+  12 ssh-keygen
+
+  14 cd .\.ssh\
+  15 cat .\id_ed25519.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIArLsT+2alJ+/R3b1S5jrZxZjECmrHOkCTb+wdMnmW+4 lenovo@DESKTOP-BAVTBUS
